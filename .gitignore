@@ -1,0 +1,58 @@
+# --- Claude Code / IDE ローカル状態 ---
+.claude/settings.local.json
+.antigravitycli/
+
+# --- Terraform ---
+**/.terraform/
+**/.terraform.lock.hcl.bak
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# --- GCP / 認証情報 ---
+*.json.key
+*-credentials.json
+service-account*.json
+gcp-key*.json
+adc.json
+.gcloud/
+
+# --- 汎用シークレット ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-*
+
+# --- ログ・ビルド成果物 ---
+*.log
+build/
+dist/
+node_modules/
+__pycache__/
+*.pyc
